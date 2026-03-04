@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['BIRD', 'BOAR', 'DOG', 'DRAGON', 'HARE', 'HORSE', 'MONKEY', 'OX', 'RAT', 'SERPENT', 'TIGER']
+
+roboflow:
+  workspace: wuttiphongps-workspace
+  project: hand-sign-detection-qm29d
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/wuttiphongps-workspace/hand-sign-detection-qm29d/dataset/2

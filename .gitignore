@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Virtual envs
+venv/
+ENV/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Data and outputs
+data/
+runs/
+models/
+photos-readme/
+training-results/
+validation-results/
+
+# Large model files
+*.pt
+*.pth
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
